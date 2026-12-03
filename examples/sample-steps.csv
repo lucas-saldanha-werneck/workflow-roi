@@ -1,0 +1,9 @@
+# EXAMPLE DATA, invented for this demo. Not from any real company.
+workflow,step,minutes_per_run,runs_per_month,error_rate_pct,rework_minutes,rule_based,data_structured,handoffs
+Client onboarding,Copy intake form into CRM,12,200,6,20,yes,yes,2
+Client onboarding,Draft kickoff summary email,15,120,2,10,partial,partial,1
+Invoice follow-up,Match payment to open invoice,8,400,4,15,yes,yes,2
+Invoice follow-up,Decide payment plan for late client,45,30,10,60,no,no,3
+Reporting,Build weekly status deck,90,16,5,45,partial,partial,1
+Support,Triage inbound ticket to queue,3,1500,8,10,yes,partial,2
+Contract review,Read contract for unusual clauses,60,25,3,120,no,no,1
