@@ -4,6 +4,6 @@
   "description": "Rank workflow steps by automation payback from a small CSV. Zero dependencies.",
   "type": "module",
   "bin": { "workflow-roi": "src/cli.js" },
-  "scripts": { "test": "node --test test/" },
+  "scripts": { "test": "node --test test/*.test.js" },
   "license": "MIT"
 }
